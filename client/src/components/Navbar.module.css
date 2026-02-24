@@ -1,0 +1,147 @@
+/* Container navbar */
+.nav {
+  /* Flex horizontal */
+  display: flex;
+  /* Alignement vertical */
+  align-items: center;
+  /* Espace entre les blocs */
+  justify-content: space-between;
+  /* Fond blanc */
+  background: #ffffff;
+  /* Bordure bas */
+  border-bottom: 1px solid #e6e8ec;
+  /* Padding */
+  padding: 10px 16px;
+  /* Sticky en haut */
+  position: sticky;
+  /* Collé en haut */
+  top: 0;
+  /* Au-dessus du contenu */
+  z-index: 10;
+}
+
+/* Bloc marque */
+.brand {
+  /* Flex */
+  display: flex;
+  /* Align */
+  align-items: center;
+  /* Espacement */
+  gap: 8px;
+}
+
+/* Emoji / icône */
+.brandMark {
+  /* Taille */
+  font-size: 18px;
+}
+
+/* Texte */
+.brandText {
+  /* Gras */
+  font-weight: 800;
+  /* Taille */
+  font-size: 16px;
+}
+
+/* Liens */
+.links {
+  /* Flex */
+  display: flex;
+  /* Wrap pour responsive */
+  flex-wrap: wrap;
+  /* Espacement */
+  gap: 10px;
+  /* Centrer */
+  justify-content: center;
+}
+
+/* Style lien */
+.link {
+  /* Pas de soulignement */
+  text-decoration: none;
+  /* Couleur */
+  color: #333;
+  /* Padding cliquable */
+  padding: 8px 10px;
+  /* Rayon */
+  border-radius: 10px;
+  /* Fond transparent */
+  background: transparent;
+  /* Transition */
+  transition: background 0.15s ease, color 0.15s ease;
+  /* Taille */
+  font-size: 14px;
+}
+
+/* Hover */
+.link:hover {
+  /* Fond léger */
+  background: #f2f4f7;
+}
+
+/* Actif */
+.active {
+  /* Fond actif */
+  background: #e8f5e9;
+  /* Couleur active */
+  color: #1b5e20;
+}
+
+/* Actions */
+.actions {
+  /* Flex */
+  display: flex;
+  /* Align */
+  align-items: center;
+}
+
+/* Bouton logout */
+.logout {
+  /* Padding */
+  padding: 8px 12px;
+  /* Bordure */
+  border: 1px solid #d7dbe3;
+  /* Fond */
+  background: #fff;
+  /* Rayon */
+  border-radius: 10px;
+  /* Curseur */
+  cursor: pointer;
+  /* Taille */
+  font-size: 14px;
+}
+
+/* Hover bouton */
+.logout:hover {
+  /* Fond */
+  background: #f6f7f9;
+}
+
+/* --- Responsive mobile --- */
+@media (max-width: 640px) {
+  .nav {
+    /* Stack vertical */
+    flex-direction: column;
+    /* Align gauche */
+    align-items: stretch;
+    /* Gap */
+    gap: 10px;
+  }
+
+  .links {
+    /* Liens sur une ligne scrollable si nombreux */
+    overflow-x: auto;
+    /* Empêche retour ligne sur mobile si tu veux */
+    flex-wrap: nowrap;
+    /* Align gauche */
+    justify-content: flex-start;
+    /* Petite marge */
+    padding-bottom: 4px;
+  }
+
+  .actions {
+    /* Aligner à droite */
+    justify-content: flex-end;
+  }
+}

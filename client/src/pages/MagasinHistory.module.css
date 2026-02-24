@@ -1,0 +1,44 @@
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.title {
+  margin: 0 0 12px 0;
+}
+
+.list {
+  display: grid;
+  gap: 10px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e6e8ec;
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.week {
+  font-weight: 700;
+}
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.SUBMITTED {
+  background: #d4edda;
+  color: #1b5e20;
+}
+
+.LOCKED {
+  background: #e2e3e5;
+  color: #333;
+}

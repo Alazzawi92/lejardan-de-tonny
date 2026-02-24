@@ -1,0 +1,84 @@
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.title {
+  margin-bottom: 8px;
+}
+
+.week {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.status {
+  margin-bottom: 14px;
+}
+
+.badge {
+  margin-left: 6px;
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.NOT_STARTED {
+  background: #f0f0f0;
+}
+
+.IN_PROGRESS {
+  background: #fff3cd;
+}
+
+.SUBMITTED {
+  background: #d4edda;
+}
+
+.card {
+  background: white;
+  padding: 12px;
+  border: 1px solid #e6e8ec;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.productName {
+  font-weight: 600;
+}
+
+.price {
+  font-size: 14px;
+  color: #666;
+}
+
+.input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #d7dbe3;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #2f7d32;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.success {
+  margin-top: 12px;
+  color: #2f7d32;
+  font-weight: 600;
+}

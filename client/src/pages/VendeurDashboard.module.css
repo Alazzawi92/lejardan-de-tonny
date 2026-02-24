@@ -1,0 +1,83 @@
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.title {
+  margin: 0 0 12px 0;
+}
+
+.grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.card {
+  background: white;
+  border: 1px solid #e6e8ec;
+  border-radius: 12px;
+  padding: 12px;
+}
+
+.name {
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.NOT_STARTED {
+  background: #f0f0f0;
+  color: #333;
+}
+
+.IN_PROGRESS {
+  background: #fff3cd;
+  color: #7a5a00;
+}
+
+.SUBMITTED {
+  background: #d4edda;
+  color: #1b5e20;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.link {
+  text-decoration: none;
+  border: 1px solid #d7dbe3;
+  padding: 8px 10px;
+  border-radius: 10px;
+  color: #111;
+  background: #fff;
+  font-size: 14px;
+}
+
+.link:hover {
+  background: #f6f7f9;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
